@@ -12,7 +12,7 @@ in the Railway dashboard and deploy.
 2. Choose **Deploy from GitHub repo**
 3. Select the Watchtower repository
 
-Railway will auto-detect the `Dockerfile` and `railway.toml`.
+Railway will auto-detect the `Dockerfile`.
 
 ### 2. Set environment variables
 
