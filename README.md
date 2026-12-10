@@ -237,7 +237,7 @@ See [docs/railway.md](docs/railway.md) for the full Railway deployment guide.
 ├── Cargo.toml
 ├── build.rs                    # Protobuf code generation
 ├── Dockerfile                  # Multi-stage container build
-├── railway.toml                # Railway platform configuration
+├── .railway/railway.ts         # Railway IaC for the hosted service
 ├── Makefile
 └── watchtower.example.yaml     # Example configuration
 ```

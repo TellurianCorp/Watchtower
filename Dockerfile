@@ -21,7 +21,8 @@ RUN mkdir -p /etc/watchtower /var/lib/watchtower
 EXPOSE 9090 9091 9092
 
 # Health check for local Docker usage.
-# Railway uses its own health check (configured in railway.toml).
+# Railway ignores it and runs its own deploy check; the hosted service is
+# configured in .railway/railway.ts.
 HEALTHCHECK --interval=10s --timeout=3s --start-period=5s --retries=3 \
     CMD ["curl", "-fs", "http://localhost:9091/healthz"]
 
